@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-23T13:58:04.859234+00:00",
+  "updated_at": "2026-12-24T06:17:55.963543+00:00",
   "pages": [
     {
       "company": "코텍",
       "url": "https://kortek.career.greetinghr.com/ko/main",
       "type": "official_careers",
       "status": "ok",
-      "sha256": "8d315b90f2cbc82baa8da64142570a801bd9a48ca3b9cd905c71911b2c0456f8",
+      "sha256": "e6e4fa42fcb34dea3a07b2083fdef5285818178c452ce69af16fb15f8d64c788",
       "error": null,
       "changed": true,
-      "last_success_at": "2026-12-23T13:58:04.859191+00:00"
+      "last_success_at": "2026-12-24T06:17:55.963501+00:00"
     },
     {
       "company": "삼성전자",
       "url": "https://www.samsungcareers.com/",
       "type": "official_careers",
       "status": "ok",
-      "sha256": "e1aea370fe7bfbe3bbf30bd64ca01942421191f68b5f6701dae1e8587b3855dd",
+      "sha256": "04716aa062a04968128c1ae1fab60758a20b76b5fb1a1108ab2982b2985dab2f",
       "error": null,
       "changed": true,
-      "last_success_at": "2026-12-23T13:58:04.859219+00:00"
+      "last_success_at": "2026-12-24T06:17:55.963531+00:00"
     },
     {
       "company": "HL만도",
@@ -29,7 +29,7 @@
       "sha256": "da97935e746e6f3f77e5f9fcc158d3e0d540ea6dad6150cdc6ad832abaccfd12",
       "error": null,
       "changed": false,
-      "last_success_at": "2026-12-23T13:58:04.859225+00:00"
+      "last_success_at": "2026-12-24T06:17:55.963535+00:00"
     },
     {
       "company": "현대자동차",
@@ -39,7 +39,7 @@
       "sha256": "822f6320687d5e59f32fc235d6c756524c356d820d4e3c96821aeaf5a1b8b7df",
       "error": null,
       "changed": false,
-      "last_success_at": "2026-12-23T13:58:04.859228+00:00"
+      "last_success_at": "2026-12-24T06:17:55.963538+00:00"
     }
   ]
 }
